@@ -1,0 +1,8 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="All rights reserved"
+[[mods]]
+modId="speedrunnerai"
+version="0.1"
+displayName="Speedrunner AI (Manhunt)"
+description="Um NPC que tenta zerar o jogo."

@@ -1,0 +1,15 @@
+SPEEDRUNNER AI - Forge 1.16.5 (ainda não compilado nem testado)
+
+COMPILAR PELO GITHUB
+1. Crie um repositório e envie o CONTEÚDO desta pasta (inclusive a pasta .github).
+2. Aba Actions > build > aguarde. Baixe o artefato "mod" (o .jar está dentro).
+3. Coloque o .jar na pasta mods do Forge 1.16.5.
+Se falhar, copie o erro do log e me envie.
+
+No PC: JDK 8 + Gradle 7.6.4, rode "gradle build"; o .jar sai em build/libs.
+
+COMANDOS (precisa de cheats/op)
+/speedrunner invocar
+/speedrunner bussola [jogador]
+/speedrunner status
+/speedrunner remover
